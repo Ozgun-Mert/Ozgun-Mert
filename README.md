@@ -70,8 +70,7 @@ A collection of small, focused scrapers, each with its own tests and README.
 ### Now
 
 - Studying for a BSc in Information Engineering at the Technical University of Munich
-- Learning about knowledge graph embeddings and how stable their predictions are
-- Took part in the NASA Space Apps Challenge 2026 with a team of five
+- Building my own websites for my liking and for others to use
 
 <br>
 
