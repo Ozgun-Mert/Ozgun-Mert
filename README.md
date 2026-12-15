@@ -32,7 +32,6 @@ I build web apps with React, TypeScript and Python, and I like turning AI into t
 ## 🌱 Currently
 
 - 🎓 Studying for a BSc in Information Engineering at the Technical University of Munich
-- 🧠 Exploring knowledge graph embeddings
 
 ## 📫 Get in touch
 
