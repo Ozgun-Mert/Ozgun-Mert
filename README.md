@@ -1,53 +1,80 @@
-# Hi, I'm Mert 👋
+# Özgün Mert Şahin
 
-**Full-stack developer and Information Engineering student at TUM**
+Full-stack developer and Information Engineering student at TUM.
+I build web apps and AI tools with TypeScript, React and Python.
 
-I build web apps with React, TypeScript and Python, and I like turning AI into tools people actually use. Based between Heilbronn 🇩🇪 and Istanbul 🇹🇷.
+[Website](https://ozgunmertsahindev.dev) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/%C3%B6zg%C3%BCn-mert-%C5%9Fahin) &nbsp;·&nbsp; [Medium](https://medium.com/@Ozgun_Mert_Sahin)
 
-[![Website](https://img.shields.io/badge/Website-ozgunmertsahindev.dev-111111?style=flat-square)](https://ozgunmertsahindev.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/%C3%B6zg%C3%BCn-mert-%C5%9Fahin)
-[![Medium](https://img.shields.io/badge/Medium-Read-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@Ozgun_Mert_Sahin)
+<br>
 
-## 🚀 Projects
+### About
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**FormSynced**](https://formsynced.com) | Browser extension and web app that fills in job applications and other forms with AI | Next.js, TypeScript, Express, PostgreSQL, OpenAI API, Docker |
-| [**Quarified**](https://quarified.com/en) | QR-code ordering for restaurants, with no app to install | Next.js, TypeScript, Docker |
-| [**Pure Python Quant**](https://github.com/Ozgun-Mert/pure-python-quant) | Tests combinations of technical indicators on historical market data to find rule-based trading signals | Python |
-| [**Agent Skills**](https://github.com/Ozgun-Mert/skills) | Reusable Claude workflows for stock analysis, SEO, backend checks and frontend work | Claude |
-| [**Web Scraping**](https://github.com/Ozgun-Mert/Web-Scraping) | Small, tested Python scrapers, each with its own README | Python, BeautifulSoup, pytest |
+I like taking an idea all the way from a blank repo to something people can open and use. That usually means working across the whole product: the interface, the API, the database and the deployment.
 
-## 🛠️ Tech stack
+Most of my projects start with a repetitive task that software should be handling, like retyping the same details into job applications or waiting for someone to take your order. Lately, much of that work involves AI, both as a feature in what I build and as part of how I build it.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+I'm from Istanbul and now split my time between there and Heilbronn, where I study.
 
-## 🌱 Currently
+<br>
 
-- 🎓 Studying for a BSc in Information Engineering at the Technical University of Munich
+### Products
 
-## 📫 Get in touch
+**[FormSynced](https://formsynced.com)**
+<br>
+A browser extension and web app that uses AI to fill in online forms, built mainly for job applications. It covers the full stack: the extension, the website, the API and the database behind them.
+<br>
+<sub>Next.js · TypeScript · Chrome Extension · Express · PostgreSQL · OpenAI API · Docker</sub>
 
-Reach me through [my website](https://ozgunmertsahindev.dev) or [LinkedIn](https://www.linkedin.com/in/%C3%B6zg%C3%BCn-mert-%C5%9Fahin).
+**[Quarified](https://quarified.com/en)**
+<br>
+QR-code ordering for restaurants. Guests scan the code and order from their phone, with no app to install.
+<br>
+<sub>Next.js · TypeScript · Docker</sub>
 
-<!--
-**Ozgun-Mert/Ozgun-Mert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
 
-Here are some ideas to get you started:
+### Open source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[pure-python-quant](https://github.com/Ozgun-Mert/pure-python-quant)**
+<br>
+Tests combinations of technical indicators against historical market data to find rule-based trading signals.
+<br>
+<sub>Python</sub>
+
+**[skills](https://github.com/Ozgun-Mert/skills)**
+<br>
+Reusable Claude workflows for jobs I do often: stock analysis, SEO planning, backend health checks and frontend development.
+<br>
+<sub>Claude · AI agents</sub>
+
+**[Web-Scraping](https://github.com/Ozgun-Mert/Web-Scraping)**
+<br>
+A collection of small, focused scrapers, each with its own tests and README.
+<br>
+<sub>Python · BeautifulSoup · Requests · pytest</sub>
+
+<br>
+
+### What I work with
+
+**Frontend** &nbsp; React, Next.js, TypeScript
+<br>
+**Backend** &nbsp; Node.js, Express, Python, PostgreSQL
+<br>
+**AI** &nbsp; OpenAI API, Claude, agent workflows
+<br>
+**Tooling** &nbsp; Docker, pytest, Chrome Extensions
+
+<br>
+
+### Now
+
+- Studying for a BSc in Information Engineering at the Technical University of Munich
+- Learning about knowledge graph embeddings and how stable their predictions are
+- Took part in the NASA Space Apps Challenge 2026 with a team of five
+
+<br>
+
+### Contact
+
+Have an idea, a question or a project in mind? Reach me through [my website](https://ozgunmertsahindev.dev) or on [LinkedIn](https://www.linkedin.com/in/%C3%B6zg%C3%BCn-mert-%C5%9Fahin).
